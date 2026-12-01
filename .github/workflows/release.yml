@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
       # Fails the release if CHANGELOG.md has no section for this tag, which is
       # the cheapest way to stop an unannotated version going out.
-      - uses: taiki-e/create-gh-release-action@eba8ea96c86cca8a37f1b56e94b4d13301fba651 # v1.11.0
+      - uses: taiki-e/create-gh-release-action@045e5c0ed9c50cc1f96de7e891a09ad3daea245f # v1.12.0
         with:
           changelog: CHANGELOG.md
           token: ${{ secrets.GITHUB_TOKEN }}
